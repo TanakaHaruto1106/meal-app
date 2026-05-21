@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Meal App</title>
+</head>
+
+<body>
+
+  <h1>運動管理アプリ</h1>
+
+  <p>今日の運動量を入力</p>
+
+  <input type="text" id="exercise">
+
+  <button onclick="showMessage()">
+    決定
+  </button>
+
+  <p id="result"></p>
+
+  <script>
+
+    function showMessage() {
+
+      let value =
+        document.getElementById("exercise").value;
+
+      if (value >= 10000) {
+
+        document.getElementById("result").innerText =
+          "高タンパク料理がおすすめ！";
+
+      } else {
+
+        document.getElementById("result").innerText =
+          "バランス料理がおすすめ！";
+      }
+    }
+
+  </script>
+
+</body>
+
+</html>
